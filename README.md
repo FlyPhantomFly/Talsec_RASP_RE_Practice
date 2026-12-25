@@ -134,6 +134,17 @@ c0ecd8195ed5e7b2292c62a6464c509255ebf9ea38e91a5fdca367d2dedabb64  FreeRASP-Cordo
 b7c9092a64b7a5947894f7f06b2870634e911a49a46e9f6a0136e79b5b37a74a  freeMalwareDetection-Cordova_demo_debug.apk
 ```
 
+## Community
+
+<p align="center">
+  <a href="https://t.me/+WeB9czfzI54zNWY5">
+    <img src="https://img.shields.io/badge/Telegram-Reverse%20Engineering%20Discussion-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram: Reverse Engineering Discussion" />
+  </a><br />
+  <a href="https://t.me/Fly_Phantom_Fly">
+    <img src="https://img.shields.io/badge/Telegram-%40Fly__Phantom__Fly-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram: @Fly_Phantom_Fly" />
+  </a>
+</p>
+
 ## License
 
 The demo apps are Talsec's and are MIT licensed. See the upstream repositories
